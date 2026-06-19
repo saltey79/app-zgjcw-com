@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saltey79.github.io/app-zgjcw-com/sitemap.xml
